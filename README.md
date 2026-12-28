@@ -1,6 +1,7 @@
 # SecondDesktop 🐝🖥️
 
-<img width="1600" height="840" alt="SecondDesktop Front github picture" src="https://github.com/user-attachments/assets/b65ad7a8-741f-4d9d-8b08-78deef002396" />
+<img width="1600" height="600" alt="SecondDesktop Front image" src="https://github.com/user-attachments/assets/00b4097e-4436-4a64-8460-951554f438fd" />
+
 
 Run your Roblox macro on a second Windows desktop, and play another game at the same time.
 

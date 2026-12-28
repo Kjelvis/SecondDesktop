@@ -1,0 +1,51 @@
+﻿SECOND DESKTOP
+Kjør macroen på et ekstra skrivebord, og spill noe annet samtidig.
+
+DU TRENGER
+- Windows 11 Pro er best. Andre versjoner virker kanskje ikke.
+- PASSORDET til Windows-kontoen din. PIN virker ikke her.
+
+START
+1. Høyreklikk zip-fila > Pakk ut alle.
+2. Dobbeltklikk 1_BUILD. Vent på DONE!
+   "Windows beskyttet PC-en"? Trykk Mer info > Kjør likevel.
+3. Dobbeltklikk SecondDesktop (programmet, ikke .cs-fila).
+4. Trykk Ja, og Ja igjen når Windows spør.
+5. Skriv Windows-passordet ditt. Svart skjerm? Vent 2 minutter.
+
+KJØR MACROEN
+1. Lukk Roblox og macroen på det vanlige skrivebordet.
+2. Åpne begge inne i Second Desktop, og trykk Start.
+3. Test i 10 minutter før du går fra den.
+
+"YOUR CREDENTIALS DID NOT WORK"
+Ikke gjett mange ganger. Windows kan låse deg ute en stund.
+1. Innstillinger > Kontoer > Påloggingsalternativer.
+   Skru AV at bare Windows Hello er tillatt for Microsoft-kontoer.
+2. Windows + L > Påloggingsalternativer > nøkkelen > skriv PASSORDET.
+3. Åpne SecondDesktop igjen, og bruk samme passord.
+Da blir PC-en litt mindre sikker, fordi passordet også virker, ikke bare
+PIN. Ha et sterkt passord. Du kan skru det på igjen.
+
+GREIT Å VITE
+- Du kan legge andre vinduer oppå. Minimer-knappen legger vinduet bakerst.
+- Ikke lukk vinduet, og ikke bruk Windows + D, mens macroen går.
+- PC-en holder seg våken så lenge du er koblet til.
+- Spill noe som ikke er Roblox på det vanlige skrivebordet.
+- Vil du kopiere mellom skrivebordene? Kryss av for "Copy and paste
+  between desktops", og koble til på nytt.
+- Discord åpner kanskje ikke begge steder. Bruk den på det vanlige.
+
+FJERN DET
+1. Trykk "Close desktop 2", og lukk vinduet.
+2. Dobbeltklikk TURN_OFF.
+3. Skru Windows Hello-valget PÅ igjen hvis du endret det.
+4. Slett mappa.
+
+ER DET TRYGT?
+All koden ligger i SecondDesktop.cs, så alle kan lese den. Den har ingen
+internettkode, lagrer ingen passord og oppdaterer ikke seg selv. Bruk på
+eget ansvar. Send aldri passordet ditt til noen, heller ikke en venn.
+
+Takk til MultiSeat (github.com/neezie1/MultiSeat), som er åpen kildekode
+og viste hvordan Windows åpner det ekstra skrivebordet.

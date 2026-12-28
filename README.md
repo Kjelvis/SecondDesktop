@@ -6,7 +6,7 @@ A normal macro takes over your mouse and keyboard. SecondDesktop opens the extra
 
 Norsk guide: [LES_MEG.txt](LES_MEG.txt)
 
-> **Status: early.** Tested on one Windows 11 PC with Bee Swarm Simulator and Revolution Macro. Test it yourself before you leave it running.
+> **Early version ⚠️** Ran for hours on one Windows 11 PC. Copy and paste, staying awake and the new minimize button are **not tested yet**. Try it yourself before you leave it running.
 
 ## What it does and doesn't do
 

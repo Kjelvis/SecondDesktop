@@ -1,5 +1,7 @@
 # SecondDesktop 🐝🖥️
 
+<img width="1600" height="840" alt="SecondDesktop Front github picture" src="https://github.com/user-attachments/assets/b65ad7a8-741f-4d9d-8b08-78deef002396" />
+
 Run your Roblox macro on a second Windows desktop, and play another game at the same time.
 
 A normal macro takes over your mouse and keyboard. SecondDesktop opens the extra desktop that is **already built into Windows**, in its own window. The macro uses the mouse in there, and you keep yours.
